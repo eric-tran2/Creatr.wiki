@@ -1,0 +1,1 @@
+is a clone of Flickr - where it allows users to share their photographic creations 
