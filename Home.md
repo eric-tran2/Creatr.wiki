@@ -1,10 +1,10 @@
 ## Welcome to the Creatr wiki!
 
-* [MVP List](sadasd)
-* [Database Schema](asdasdasd)
-* [Sample State](sdadasda)
-* [Frontend Routes and Componenets](sdasds)
-* [Backend Routes](sdadsa)
+* [MVP List](mvp-list)
+* [Database Schema](database-schema)
+* [Sample State](sameple-state)
+* [Frontend Routes and Components(frontend-routes-and-components)
+* [Backend Routes](backend-routes)
 
 
 
