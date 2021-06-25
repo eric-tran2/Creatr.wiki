@@ -21,6 +21,16 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
+# _**Favorites**_
+***
+|Column Name|Data Type|Details|
+ |-|-|-| 
+|id|integer|not null, primary key|
+|photo_id|integer|not null, indexed, foreign key|
+|favorited_id|integer|not null, indexed, foreign_key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
 # _**Likes**_
 ***
 |Column Name|Data Type|Details|
