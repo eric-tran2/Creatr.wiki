@@ -11,8 +11,9 @@ Below are the features that will be created for Creatr. Creatr is a clone of [Fl
 * Allow logged in users to post photos
 * Allow logged in users to delete photos
 * Displaying all users photos on the user's profile
-### 4) Likes and Comments
-* Allow logged in users to like photos
+### 4) Favorites, Likes and Comments 
+* Allow logged in users to favorite photos (red heart / yellow star)
+* Allow logged in users to like photos ( thumbs up)
 * Allow logged in users to comment on photos
 ### 5) Tags
 * Allows user to create tags
