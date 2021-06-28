@@ -1,4 +1,4 @@
-{
+```{
   entities: {
     users: {
       1: {
@@ -9,7 +9,7 @@
       }
       2: {
         id: 2,
-        username: 'jimmyPestos@gmail.com',
+        username: 'jimmyPestosgmailcom',
         profilePicture: 'jimmy-pestos-from-bobs-burger.png',
         accountCreated: '2022-02-02 02:35:01 UTC'
       }
@@ -102,3 +102,4 @@
     }
   }
 }
+```
