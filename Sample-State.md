@@ -98,7 +98,7 @@
     errors: {
       loginFailure: ['Invalid username/password'],
       album: ['Title cannot be blank'],
-      photos: ['Incorrect file format, please try saving it in a photo format']
+      photos: ['Incorrect file format, please try saving it as a photo format']
     }
   }
 }
