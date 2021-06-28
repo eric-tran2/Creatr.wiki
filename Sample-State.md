@@ -66,13 +66,15 @@
         id: 32,
         comment: 'Photo looks a little distorted',
         commenterId: 12,
-        photoId: 2
+        photoId: 2,
+        commentedAt: '2021-12-25 11:17:11 UTC'
       }
       22: {
         id: 22,
         comment: 'Not bad',
         commenterId: 2,
-        photoId: 19
+        photoId: 19,
+        commentedAt: '2021-12-20 12:07:02 UTC'
       }
     }
 
