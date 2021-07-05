@@ -10,7 +10,7 @@
       }
       2: {
         id: 2,
-        username: 'jimmyPestos@gmail.com',
+        email: 'jimmyPestos@gmail.com',
         profilePicture: 'jimmy-pestos-from-bobs-burger.png',
         accountCreated: '2022-02-02 02:35:01 UTC'
       }
