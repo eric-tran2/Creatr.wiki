@@ -3,15 +3,15 @@
 |Column Name|Data Type|Details|
  |-|-|-|
 |id|integer|not null, primary key|
-|firstname|string|not null|
-|lastname|string|not null|
+|first_name|string|not null|
+|last_name|string|not null|
+|your_age|integer|not null|
 |email|string|not null, indexed, unique|
 |passsword_digest|string|not null|
 |session_token|string|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-* add_index for ```firstname``` ```lastname```
 * add_index for ```email``` ```unique: true```
 * add_index on session_token ```session_token``` ```unique: true```
 * has many ```albums```
@@ -27,7 +27,7 @@
  |-|-|-| 
 |id|integer|not null, primary key|
 |author_id|integer|not null, foreign key|
-|title|string|not null|
+|title|string|not null, indexed|
 |description|text||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
@@ -42,7 +42,7 @@
 |Column Name|Data Type|Details|
  |-|-|-| 
 |id|integer|not null, primary key|
-|author_id|integer|not null, foreign key|
+|author_id|integer|not null, indexed, foreign key|
 |title|string||
 |description|text||
 |created_at|datetime|not null|
@@ -50,10 +50,9 @@
 
 * belongs to a ```user```
 * author_id references ```user```
-* add_index for ```title```
-* add_index for ```comments```
+* add_index for ```author_id```
+* has many ```comments```
 * has many ```photos```
-* has many ```likes```
 * has many ```favorites```
 
 # _**Favorites**_
@@ -62,25 +61,16 @@
  |-|-|-| 
 |id|integer|not null, primary key|
 |photo_id|integer|not null, indexed, foreign key|
-|favorited_id|integer|not null, indexed, foreign_key|
+|favoriter_id|integer|not null, indexed, foreign_key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
+* ```photo_id``` foreign_key references ```photo```
+* ```favoriter_id``` foreign_key references ```favoriter```
 * belongs to a ```photo```
-* belongs to ```user who favorite'd```
-
-# _**Likes**_
-***
-|Column Name|Data Type|Details|
- |-|-|-| 
-|id|integer|not null, primary key|
-|photo_id|integer|not null, indexed, foreign key|
-|liker_id|integer|not null, indexed, foreign_key|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-
-* belongs to a ```photo```
-* belongs to ```liker```
+* belongs to ```favoriter```
+* add_index for ```photo_id```
+* add_index for ```favoriter_id```
 
 # _**Comments**_
 ***
@@ -93,18 +83,29 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-* comment references ```commenter_id```
+* ```photo_id``` foreign_key references ```photos```
+* ```commenter_id``` foreign_key references ```commenter```
 * belongs to a ```photo```
+* belongs to ```commenter```
+* add_index for ```photo_id```
+* add_index for ```commenter_id```
 
 # _**Tags**_
 ***
 |Column Name|Data Type|Details|
  |-|-|-| 
 |id|integer|not null, primary key|
-|photo_id|integer|not null, foreign key|
+|photo_id|integer|not null, indexed, foreign key|
 |name|string|not null, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+
+* ```photo_id``` foreign_key references photos
+* belongs to ```photo```
+* add_index for ```name```
+* add_index for ```photo_id```
+
+
 
 
 
