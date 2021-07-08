@@ -43,6 +43,7 @@
  |-|-|-| 
 |id|integer|not null, primary key|
 |author_id|integer|not null, indexed, foreign key|
+|views|integer|not null, default: 0|
 |title|string||
 |description|text||
 |created_at|datetime|not null|
@@ -52,7 +53,6 @@
 * author_id references ```user```
 * add_index for ```author_id```
 * has many ```comments```
-* has many ```photos```
 * has many ```favorites```
 
 # _**Favorites**_
@@ -66,12 +66,11 @@
 |updated_at|datetime|not null|
 
 * ```photo_id``` foreign_key references ```photo```
-* ```favoriter_id``` foreign_key references ```favoriter```
+* ```favoriter_id``` foreign_key references ```users```
 * belongs to a ```photo```
 * belongs to ```favoriter```
 * add_index for ```photo_id```
-* add_index for ```favoriter_id```
-
+* add_index for [```favoriter_id```,```:photo_id```], ```unique: true```
 # _**Comments**_
 ***
 |Column Name|Data Type|Details|
@@ -84,7 +83,7 @@
 |updated_at|datetime|not null|
 
 * ```photo_id``` foreign_key references ```photos```
-* ```commenter_id``` foreign_key references ```commenter```
+* ```commenter_id``` foreign_key references ```users```
 * belongs to a ```photo```
 * belongs to ```commenter```
 * add_index for ```photo_id```
@@ -103,7 +102,7 @@
 * ```photo_id``` foreign_key references photos
 * belongs to ```photo```
 * add_index for ```name```
-* add_index for ```photo_id```
+* add_index for [```photo_id```,```:name```], ```unique: true```
 
 
 
