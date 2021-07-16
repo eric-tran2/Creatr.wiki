@@ -18,9 +18,8 @@ Below are the features that will be created for Creatr. Creatr is a clone of [Fl
 * Allows the owner of the account to be able to post, update, delete photos in album
 ### 5) Comments(1 day)
 * Allow logged in users to comment on photos
-### 6) Tags(2 days)
-* Allows user to create tags
-* Clicking on tags to follow into other photos with the same tags
+### 6) Favorites(2 days)
+* Allow logged in users to favorite photos (red heart ❤️ / yellow star ⭐ )
 ### 7) Production README(0.5 days)
 
 
@@ -32,8 +31,8 @@ Below are the features that will be created for Creatr. Creatr is a clone of [Fl
 ### 2) Limited scrolling/Next page function
 * Setting limit for amount of photos on one page
 * Creating pages for extra photos
-### 3) Favorites and Likes 
-* Allow logged in users to favorite photos (red heart ❤️ / yellow star ⭐ )
-* Allow logged in users to like photos ( thumbs up 👍)
+### 3) Tags
+* Allows user to create tags
+* Clicking on tags to follow into other photos with the same tags
 ### 4) Search function
 * Allow users to search for other users, tags, photos
